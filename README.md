@@ -1,7 +1,6 @@
 # HK Speedrun strats export
 
-Machine-readable copy of the strats channels from the **HK Speedrun and Racing Community** Discord, published with the server admins' approval:
-
+Machine-readable copy of the strats channels from the **HK Speedrun and Racing Community** Discord
 | File | Channel |
 |---|---|
 | [`data/hk-strats.json`](data/hk-strats.json) | `#hk-strats` |
