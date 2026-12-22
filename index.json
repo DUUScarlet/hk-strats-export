@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "guild": "HK Speedrun and Racing Community",
-  "updated_at": "2026-12-21T15:59:09.409175Z",
+  "updated_at": "2026-12-22T00:44:19.677996Z",
   "channels": [
     {
       "name": "hk-strats",
@@ -13,7 +13,7 @@
       "name": "silk-strats",
       "id": "1365521515356885032",
       "file": "data/silk-strats.json",
-      "count": 1759
+      "count": 1760
     }
   ]
 }
